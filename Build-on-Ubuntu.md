@@ -1,1 +1,1 @@
-This page will tell you how to build on Arch/Manjaro.
+This page will tell you how to build SubControl on Ubuntu.
