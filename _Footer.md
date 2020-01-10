@@ -1,1 +1,1 @@
-Build on Arch/Manjaro
+[Home](https://github.com/zt-luo/SubControl/wiki) - [Build](https://github.com/zt-luo/SubControl/wiki/Build)
