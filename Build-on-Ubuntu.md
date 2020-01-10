@@ -1,1 +1,1 @@
-Build on Ubuntu
+This page will tell you how to build on Arch/Manjaro.
